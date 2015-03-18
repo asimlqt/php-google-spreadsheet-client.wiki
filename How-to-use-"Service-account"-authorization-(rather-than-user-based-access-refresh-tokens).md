@@ -1,6 +1,6 @@
 If you have a script or an app which always accesses the same spreadsheet to store data (perhaps from a website form) it is generally easier to use "Service account" authorization which doesn't require the user-authorization-redirect flow, nor the use of refresh tokens.  Here is how to achieve it:
 
-1. Create the “Service Account” via Google Developer Console
+1. Create the “Service Account” via [Google Developer Console](https://console.developers.google.com/)
 
     ![](http://imagizer.imageshack.com/img537/7117/NOLo9F.png)
 
