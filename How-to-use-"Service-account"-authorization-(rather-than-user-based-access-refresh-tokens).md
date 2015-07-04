@@ -25,7 +25,7 @@ If you have a script or an app which always accesses the same spreadsheet to sto
         $client = new Google_Client();
         $client->setClientId($clientId);
 
-        $cred = new Google_Auth_AssertionCredentials(
+        $cred = new Google_AssertionCredentials(
             $clientEmail,
             array('https://spreadsheets.google.com/feeds'),
             file_get_contents($pathToP12File)
